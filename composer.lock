@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c80947fa1cdfdb612e4ff4476177615f",
+    "content-hash": "12174209518079aaa0b2a94c1590594e",
     "packages": [
         {
             "name": "async-aws/core",
@@ -63163,14 +63163,8 @@
             "version": "0.7.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/spryker-sdk/spryk.git",
+                "url": "git@github.com:spryker-sdk/spryk.git",
                 "reference": "9878f0c34e489fcc5bbc39017a35bc9c98c749e8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/spryker-sdk/spryk/zipball/9878f0c34e489fcc5bbc39017a35bc9c98c749e8",
-                "reference": "9878f0c34e489fcc5bbc39017a35bc9c98c749e8",
-                "shasum": ""
             },
             "require": {
                 "php": ">=8.2"
@@ -63187,15 +63181,10 @@
                     "dev-master": "1.0.x-dev"
                 }
             },
-            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "proprietary"
             ],
             "description": "Spryk module",
-            "support": {
-                "issues": "https://github.com/spryker-sdk/spryk/issues",
-                "source": "https://github.com/spryker-sdk/spryk/tree/0.7.0"
-            },
             "time": "2024-09-19T15:52:17+00:00"
         },
         {
